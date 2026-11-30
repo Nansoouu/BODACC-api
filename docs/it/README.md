@@ -6,7 +6,7 @@
 procedure collettive, vendite, cancellazioni — ogni annuncio del BODACC, collegato alla sua impresa, ai suoi
 amministratori e alla sua fonte ufficiale. Gratuito e aperto, in 20 lingue.
 
-[**bodacc.io**](https://bodacc.io) · [Documentazione dell'API](https://bodacc.io/it/documentazione) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [Documentazione dell'API](https://bodacc.io/it/documentazione) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -61,7 +61,7 @@ Ogni annuncio contiene 23 campi. Eccone uno reale, esattamente come lo restituis
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -72,7 +72,7 @@ Ogni annuncio contiene 23 campi. Eccone uno reale, esattamente come lo restituis
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -138,7 +138,7 @@ tramite `offset`.
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # Un singolo annuncio, con le sue imprese, i suoi amministratori e il suo PDF
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # Un'impresa tramite SIREN
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -251,7 +251,7 @@ dell'API, l'elenco degli URL e i riepiloghi quotidiani.
 
 - [BODACC.io](https://bodacc.io) — il sito live
 - [Ricerca imprese](https://bodacc.io/it/imprese) · [Annunci legali](https://bodacc.io/it/annunci) · [Amministratori](https://bodacc.io/it/persone)
-- [Documentazione dell'API](https://bodacc.io/it/documentazione) · [Interfaccia Swagger](https://bodacc.io/api/bodacc/docs)
+- [Documentazione dell'API](https://bodacc.io/it/documentazione) · [Interfaccia Swagger](https://bodacc.io/api/swagger-ui)
 - [Prezzi](https://bodacc.io/it/prezzi) · [Tecnologia](https://bodacc.io/it/tecnologia)
 - [Elenco degli URL (indice multilingue)](URLLIST.md)
 

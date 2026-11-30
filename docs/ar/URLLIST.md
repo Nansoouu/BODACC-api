@@ -7,14 +7,14 @@
 ## الموقع (متعدد اللغات : 20 لغة، /ar افتراضيًا)
 
 - الرئيسية: https://bodacc.io/ar
-- الإعلانات: https://bodacc.io/ar/annonces
-- الشركات: https://bodacc.io/ar/entreprises
-- الأشخاص: https://bodacc.io/ar/personnes
-- الفاعلون (الأمناء القضائيون): https://bodacc.io/ar/acteurs
-- الأسعار: https://bodacc.io/ar/tarifs
-- التقنية / البيانات المفتوحة: https://bodacc.io/ar/technologie
-- مركز المناطق: https://bodacc.io/ar/regions
-- المدن: https://bodacc.io/ar/villes
+- الإعلانات: https://bodacc.io/ar/aelanawat
+- الشركات: https://bodacc.io/ar/sharikat
+- الأشخاص: https://bodacc.io/ar/ashkhas
+- الفاعلون (الأمناء القضائيون): https://bodacc.io/ar/faeilun
+- الأسعار: https://bodacc.io/ar/alasear
+- التقنية / البيانات المفتوحة: https://bodacc.io/ar/tiknulujia
+- مركز المناطق: https://bodacc.io/ar/almanatiq
+- المدن: https://bodacc.io/ar/almudun
 
 ## الاكتشاف والخلاصات
 
@@ -23,11 +23,11 @@
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (عام، بدون مفتاح)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@
 
 ## أمثلة (صفحات الكيانات)
 
-- Example company page (ar): https://bodacc.io/ar/entreprises/514494491
-- Example notice page (ar): https://bodacc.io/ar/annonces/A202601511039
+- Example company page (ar): https://bodacc.io/ar/sharikat/514494491-les-plaquistes-girondins
+- Example notice page (ar): https://bodacc.io/ar/aelanawat/A202601511039-incorporation-107995821-110826-lebert-julien
 

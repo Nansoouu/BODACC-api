@@ -6,7 +6,7 @@
 모든 BODACC 공고를 그 기업과 임원, 공식 출처에 연결합니다. 무료이고 열려 있으며, 20개 언어를
 지원합니다.
 
-[**bodacc.io**](https://bodacc.io) · [API 문서](https://bodacc.io/ko/munseo) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [API 문서](https://bodacc.io/ko/munseo) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -61,7 +61,7 @@ BODACC.io는 그 관보를 조회할 수 있는 데이터베이스로 바꿉니�
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -72,7 +72,7 @@ BODACC.io는 그 관보를 조회할 수 있는 데이터베이스로 바꿉니�
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -136,7 +136,7 @@ REST, JSON, 공개 엔드포인트에는 키가 필요 없고, 호출당 최대 
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # 하나의 공고를, 그 기업과 임원, PDF와 함께
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # SIREN으로 기업 조회
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -191,7 +191,7 @@ DILA나 어떤 공공 기관과도 제휴 관계가 없습니다. 모든 공고�
 **BODACC API는 무료입니까?**
 
 공개 엔드포인트는 무료이며 키가 필요 없습니다. 대량 사용을 위한 유료 요금제가 있습니다 —
-[요금 보기](https://bodacc.io/ko/tarifs).
+[요금 보기](https://bodacc.io/ko/gagyeokpyo).
 
 **BODACC와 기업 인명록의 차이는 무엇입니까?**
 
@@ -247,9 +247,9 @@ DILA나 어떤 공공 기관과도 제휴 관계가 없습니다. 모든 공고�
 ## 12. BODACC 링크
 
 - [BODACC.io](https://bodacc.io) — 라이브 사이트
-- [기업 검색](https://bodacc.io/ko/entreprises) · [법률 공고](https://bodacc.io/ko/annonces) · [임원](https://bodacc.io/ko/personnes)
-- [API 문서](https://bodacc.io/ko/munseo) · [Swagger UI](https://bodacc.io/api/bodacc/docs)
-- [요금](https://bodacc.io/ko/tarifs) · [기술](https://bodacc.io/ko/technologie)
+- [기업 검색](https://bodacc.io/ko/hoesa) · [법률 공고](https://bodacc.io/ko/gong-go) · [임원](https://bodacc.io/ko/saram)
+- [API 문서](https://bodacc.io/ko/munseo) · [Swagger UI](https://bodacc.io/api/swagger-ui)
+- [요금](https://bodacc.io/ko/gagyeokpyo) · [기술](https://bodacc.io/ko/gisul)
 - [URL 목록(다국어 색인)](URLLIST.md)
 
 ---

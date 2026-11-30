@@ -6,7 +6,7 @@
 tài chính, thủ tục phá sản, bán và chuyển nhượng, xóa tên: mọi thông báo BODACC, được liên kết với
 doanh nghiệp của nó, những người quản lý và nguồn chính thức của nó. Miễn phí và mở, bằng 20 ngôn ngữ.
 
-[**bodacc.io**](https://bodacc.io) · [Tài liệu API](https://bodacc.io/vi/tai-lieu) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [Tài liệu API](https://bodacc.io/vi/tai-lieu) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -62,7 +62,7 @@ Mỗi thông báo mang 23 trường. Dưới đây là một thông báo có th�
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -73,7 +73,7 @@ Mỗi thông báo mang 23 trường. Dưới đây là một thông báo có th�
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -139,7 +139,7 @@ bằng `offset`.
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # Một thông báo, cùng doanh nghiệp, người quản lý và tệp PDF của nó
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # Một doanh nghiệp theo SIREN
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -196,7 +196,7 @@ dẫn trở lại nguồn chính thức của nó.
 **API BODACC có miễn phí không?**
 
 Các điểm truy cập mở là miễn phí và không cần khóa. Có các gói trả phí cho nhu cầu sử dụng nặng —
-[xem bảng giá](https://bodacc.io/vi/tarifs).
+[xem bảng giá](https://bodacc.io/vi/bang-gia).
 
 **Sự khác nhau giữa BODACC và một danh bạ doanh nghiệp là gì?**
 
@@ -254,9 +254,9 @@ sách URL và các bản tóm tắt hằng ngày.
 ## 12. Liên kết BODACC
 
 - [BODACC.io](https://bodacc.io) — trang web trực tiếp
-- [Tìm kiếm doanh nghiệp](https://bodacc.io/vi/entreprises) · [Thông báo pháp lý](https://bodacc.io/vi/annonces) · [Người quản lý](https://bodacc.io/vi/personnes)
-- [Tài liệu API](https://bodacc.io/vi/tai-lieu) · [Giao diện Swagger](https://bodacc.io/api/bodacc/docs)
-- [Bảng giá](https://bodacc.io/vi/tarifs) · [Công nghệ](https://bodacc.io/vi/technologie)
+- [Tìm kiếm doanh nghiệp](https://bodacc.io/vi/cong-ty) · [Thông báo pháp lý](https://bodacc.io/vi/thong-bao) · [Người quản lý](https://bodacc.io/vi/ca-nhan)
+- [Tài liệu API](https://bodacc.io/vi/tai-lieu) · [Giao diện Swagger](https://bodacc.io/api/swagger-ui)
+- [Bảng giá](https://bodacc.io/vi/bang-gia) · [Công nghệ](https://bodacc.io/vi/cong-nghe)
 - [Danh sách URL (chỉ mục đa ngôn ngữ)](URLLIST.md)
 
 ---

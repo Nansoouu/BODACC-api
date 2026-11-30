@@ -6,7 +6,7 @@
 tablo beyanları, iflas prosedürleri, satışlar, kayıt silme işlemleri — şirketine, yöneticilerine ve
 resmî kaynağına bağlanan her BODACC ilanı. Ücretsiz ve açık, 20 dilde.
 
-[**bodacc.io**](https://bodacc.io) · [API belgeleri](https://bodacc.io/tr/dokumanlar) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [API belgeleri](https://bodacc.io/tr/dokumanlar) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -61,7 +61,7 @@ Her ilan 23 alan taşır. İşte BODACC API'nin döndürdüğü şekliyle gerçe
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -72,7 +72,7 @@ Her ilan 23 alan taşır. İşte BODACC API'nin döndürdüğü şekliyle gerçe
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -137,7 +137,7 @@ REST, JSON, açık endpointlerde anahtar gerekmez, çağrı başına 500 kayda k
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # Tek bir ilan, şirketleri, yöneticileri ve PDF'i ile birlikte
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # SIREN ile bir şirket
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -251,7 +251,7 @@ listesi ve günlük özetler.
 
 - [BODACC.io](https://bodacc.io) — canlı site
 - [Şirket arama](https://bodacc.io/tr/sirketler) · [Resmî ilanlar](https://bodacc.io/tr/ilanlar) · [Yöneticiler](https://bodacc.io/tr/kisiler)
-- [API belgeleri](https://bodacc.io/tr/dokumanlar) · [Swagger arayüzü](https://bodacc.io/api/bodacc/docs)
+- [API belgeleri](https://bodacc.io/tr/dokumanlar) · [Swagger arayüzü](https://bodacc.io/api/swagger-ui)
 - [Fiyatlar](https://bodacc.io/tr/fiyatlar) · [Teknoloji](https://bodacc.io/tr/teknoloji)
 - [URL listesi (çok dilli dizin)](URLLIST.md)
 

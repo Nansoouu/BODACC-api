@@ -7,14 +7,14 @@
 ## Сайт (багатомовний : 20 мов, /uk за замовчуванням)
 
 - Головна: https://bodacc.io/uk
-- Оголошення: https://bodacc.io/uk/annonces
-- Компанії: https://bodacc.io/uk/entreprises
-- Люди: https://bodacc.io/uk/personnes
-- Актори (арбітражні керуючі): https://bodacc.io/uk/acteurs
-- Тарифи: https://bodacc.io/uk/tarifs
-- Технології / відкриті дані: https://bodacc.io/uk/technologie
-- Хаб регіонів: https://bodacc.io/uk/regions
-- Міста: https://bodacc.io/uk/villes
+- Оголошення: https://bodacc.io/uk/ogoloshennya
+- Компанії: https://bodacc.io/uk/kompaniyi
+- Люди: https://bodacc.io/uk/lyudy
+- Актори (арбітражні керуючі): https://bodacc.io/uk/diiachi
+- Тарифи: https://bodacc.io/uk/ciny
+- Технології / відкриті дані: https://bodacc.io/uk/tehnologiya
+- Хаб регіонів: https://bodacc.io/uk/regiony
+- Міста: https://bodacc.io/uk/mista
 
 ## Виявлення та стрічки
 
@@ -23,11 +23,11 @@
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (публічний, без ключа)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@
 
 ## Приклади (сторінки сутностей)
 
-- Example company page (uk): https://bodacc.io/uk/entreprises/514494491
-- Example notice page (uk): https://bodacc.io/uk/annonces/A202601511039
+- Example company page (uk): https://bodacc.io/uk/kompaniyi/514494491-les-plaquistes-girondins
+- Example notice page (uk): https://bodacc.io/uk/ogoloshennya/A202601511039-incorporation-107995821-110826-lebert-julien
 

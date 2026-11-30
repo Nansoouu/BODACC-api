@@ -6,7 +6,7 @@
 insolvency proceedings, sales, strike-offs — every BODACC notice, linked to its company, its
 directors and its official source. Free and open, in 20 languages.
 
-[**bodacc.io**](https://bodacc.io) · [API documentation](https://bodacc.io/fr/docs) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [API documentation](https://bodacc.io/fr/docs) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -61,7 +61,7 @@ Every notice carries 23 fields. Here is a real one, exactly as the BODACC API re
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -72,7 +72,7 @@ Every notice carries 23 fields. Here is a real one, exactly as the BODACC API re
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -137,7 +137,7 @@ REST, JSON, no key required on open endpoints, up to 500 records per call, pagin
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # A single notice, with its companies, its officers and its PDF
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # A company by SIREN
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -249,8 +249,8 @@ list and the daily recaps.
 
 - [BODACC.io](https://bodacc.io) — the live site
 - [Company search](https://bodacc.io/fr/entreprises) · [Legal notices](https://bodacc.io/fr/annonces) · [Directors](https://bodacc.io/fr/personnes)
-- [API documentation](https://bodacc.io/fr/docs) · [Swagger UI](https://bodacc.io/api/bodacc/docs)
-- [Pricing](https://bodacc.io/fr/tarifs) · [Technology](https://bodacc.io/fr/technologie)
+- [API documentation](https://bodacc.io/fr/docs) · [Swagger UI](https://bodacc.io/api/swagger-ui)
+- [Pricing](https://bodacc.io/fr/tarifs) · [Technology](https://bodacc.io/fr/technologie-api-mcp-server)
 - [URL list (multilingual index)](URLLIST.md)
 
 ---

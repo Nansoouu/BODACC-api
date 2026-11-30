@@ -25,11 +25,11 @@ The canonical path structure is identical in every language: `https://bodacc.io/
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (public, no key required, locale-neutral)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20

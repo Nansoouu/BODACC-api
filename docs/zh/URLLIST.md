@@ -7,14 +7,14 @@
 ## 网站（多语言 : 20 种语言，默认 /zh）
 
 - 首页: https://bodacc.io/zh
-- 公告: https://bodacc.io/zh/annonces
-- 企业: https://bodacc.io/zh/entreprises
-- 人物: https://bodacc.io/zh/personnes
-- 相关方（司法管理人）: https://bodacc.io/zh/acteurs
-- 价格: https://bodacc.io/zh/tarifs
-- 技术 / 开放数据: https://bodacc.io/zh/technologie
-- 地区中心: https://bodacc.io/zh/regions
-- 城市: https://bodacc.io/zh/villes
+- 公告: https://bodacc.io/zh/gonggao
+- 企业: https://bodacc.io/zh/gongsi
+- 人物: https://bodacc.io/zh/renyuan
+- 相关方（司法管理人）: https://bodacc.io/zh/jueser
+- 价格: https://bodacc.io/zh/jiagebiao
+- 技术 / 开放数据: https://bodacc.io/zh/jishu
+- 地区中心: https://bodacc.io/zh/diqu
+- 城市: https://bodacc.io/zh/chengshi
 
 ## 发现与源
 
@@ -23,11 +23,11 @@
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API（公开，无需密钥）
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@
 
 ## 示例（实体页面）
 
-- Example company page (zh): https://bodacc.io/zh/entreprises/514494491
-- Example notice page (zh): https://bodacc.io/zh/annonces/A202601511039
+- Example company page (zh): https://bodacc.io/zh/gongsi/514494491-les-plaquistes-girondins
+- Example notice page (zh): https://bodacc.io/zh/gonggao/A202601511039-incorporation-107995821-110826-lebert-julien
 

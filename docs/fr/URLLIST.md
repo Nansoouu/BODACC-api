@@ -12,7 +12,7 @@ Toutes les URLs ci-dessous renvoient HTTP 200 et sont publiques.
 - Personnes: https://bodacc.io/fr/personnes
 - Acteurs (mandataires judiciaires): https://bodacc.io/fr/acteurs
 - Tarifs: https://bodacc.io/fr/tarifs
-- Technologie / open data: https://bodacc.io/fr/technologie
+- Technologie / open data: https://bodacc.io/fr/technologie-api-mcp-server
 - Hub régions: https://bodacc.io/fr/regions
 - Villes: https://bodacc.io/fr/villes
 
@@ -23,11 +23,11 @@ Toutes les URLs ci-dessous renvoient HTTP 200 et sont publiques.
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (publique, sans clé)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@ Toutes les URLs ci-dessous renvoient HTTP 200 et sont publiques.
 
 ## Exemples (pages d'entités)
 
-- Example company page (fr): https://bodacc.io/fr/entreprises/514494491
-- Example notice page (fr): https://bodacc.io/fr/annonces/A202601511039
+- Example company page (fr): https://bodacc.io/fr/entreprises/514494491-les-plaquistes-girondins
+- Example notice page (fr): https://bodacc.io/fr/annonces/A202601511039-creation-107995821-110826-lebert-julien
 

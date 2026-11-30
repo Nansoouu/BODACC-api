@@ -7,14 +7,14 @@ Wszystkie poniższe adresy URL zwracają HTTP 200 i są publicznie dostępne.
 ## Serwis (wielojęzyczny : 20 języków, domyślnie /pl)
 
 - Strona główna: https://bodacc.io/pl
-- Ogłoszenia: https://bodacc.io/pl/annonces
-- Firmy: https://bodacc.io/pl/entreprises
-- Osoby: https://bodacc.io/pl/personnes
-- Aktorzy (syndycy): https://bodacc.io/pl/acteurs
-- Cennik: https://bodacc.io/pl/tarifs
-- Technologia / otwarte dane: https://bodacc.io/pl/technologie
-- Hub regionów: https://bodacc.io/pl/regions
-- Miasta: https://bodacc.io/pl/villes
+- Ogłoszenia: https://bodacc.io/pl/ogloszenia
+- Firmy: https://bodacc.io/pl/firmy
+- Osoby: https://bodacc.io/pl/osoby
+- Aktorzy (syndycy): https://bodacc.io/pl/aktorzy
+- Cennik: https://bodacc.io/pl/cennik
+- Technologia / otwarte dane: https://bodacc.io/pl/technologia
+- Hub regionów: https://bodacc.io/pl/regiony
+- Miasta: https://bodacc.io/pl/miasta
 
 ## Odkrywanie i kanały
 
@@ -23,11 +23,11 @@ Wszystkie poniższe adresy URL zwracają HTTP 200 i są publicznie dostępne.
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (publiczne, bez klucza)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@ Wszystkie poniższe adresy URL zwracają HTTP 200 i są publicznie dostępne.
 
 ## Przykłady (strony encji)
 
-- Example company page (pl): https://bodacc.io/pl/entreprises/514494491
-- Example notice page (pl): https://bodacc.io/pl/annonces/A202601511039
+- Example company page (pl): https://bodacc.io/pl/firmy/514494491-les-plaquistes-girondins
+- Example notice page (pl): https://bodacc.io/pl/ogloszenia/A202601511039-za-ozenie-firmy-107995821-110826-lebert-julien
 

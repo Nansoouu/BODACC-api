@@ -6,7 +6,7 @@
 הליכי חדלות פירעון, מכירות, מחיקות — כל הודעה של BODACC, מקושרת לחברה שלה,
 לדירקטורים שלה ולמקור הרשמי שלה. חינם ופתוח, בעשרים שפות.
 
-[**bodacc.io**](https://bodacc.io) · [תיעוד הממשק](https://bodacc.io/he/teud) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [תיעוד הממשק](https://bodacc.io/he/teud) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -61,7 +61,7 @@
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -72,7 +72,7 @@
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -136,7 +136,7 @@
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # הודעה אחת, עם החברות שלה, עם נושאי המשרה שלה ועם קובץ PDF שלה
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # חברה לפי SIREN
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -191,7 +191,7 @@ curl "https://bodacc.io/api/bodacc/annonces?famille=collective&date_debut=2026-1
 **האם ממשק BODACC הוא בחינם?**
 
 נקודות הקצה הפתוחות חינמיות ואינן דורשות מפתח. קיימות חבילות בתשלום לשימוש כבד:
-[ראו מחירים](https://bodacc.io/he/tarifs).
+[ראו מחירים](https://bodacc.io/he/mehirim).
 
 **מה ההבדל בין BODACC למדריך חברות?**
 
@@ -247,9 +247,9 @@ curl "https://bodacc.io/api/bodacc/annonces?famille=collective&date_debut=2026-1
 ## 12. קישורים של BODACC
 
 - [BODACC.io](https://bodacc.io) — האתר החי
-- [חיפוש חברות](https://bodacc.io/he/entreprises) · [הודעות משפטיות](https://bodacc.io/he/annonces) · [נושאי משרה](https://bodacc.io/he/personnes)
-- [תיעוד הממשק](https://bodacc.io/he/teud) · [ממשק Swagger](https://bodacc.io/api/bodacc/docs)
-- [מחירים](https://bodacc.io/he/tarifs) · [טכנולוגיה](https://bodacc.io/he/technologie)
+- [חיפוש חברות](https://bodacc.io/he/khavarot) · [הודעות משפטיות](https://bodacc.io/he/odaot) · [נושאי משרה](https://bodacc.io/he/anashim)
+- [תיעוד הממשק](https://bodacc.io/he/teud) · [ממשק Swagger](https://bodacc.io/api/swagger-ui)
+- [מחירים](https://bodacc.io/he/mehirim) · [טכנולוגיה](https://bodacc.io/he/tehnologia)
 - [רשימת כתובות (אינדקס רב-לשוני)](URLLIST.md)
 
 ---

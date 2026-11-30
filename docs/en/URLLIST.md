@@ -8,14 +8,14 @@ All URLs below return HTTP 200 and are publicly accessible.
 ## Site
 
 - Home: https://bodacc.io/en
-- Notices: https://bodacc.io/en/annonces
-- Companies: https://bodacc.io/en/entreprises
-- People: https://bodacc.io/en/personnes
+- Notices: https://bodacc.io/en/notices
+- Companies: https://bodacc.io/en/companies
+- People: https://bodacc.io/en/people
 - Actors (court-appointed representatives): https://bodacc.io/en/acteurs
-- Pricing: https://bodacc.io/en/tarifs
-- Technology / open data: https://bodacc.io/en/technologie
+- Pricing: https://bodacc.io/en/pricing
+- Technology / open data: https://bodacc.io/en/technology
 - Regions hub: https://bodacc.io/en/regions
-- Cities: https://bodacc.io/en/villes
+- Cities: https://bodacc.io/en/cities
 
 ## Discovery & feeds
 
@@ -24,11 +24,11 @@ All URLs below return HTTP 200 and are publicly accessible.
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (public, no key required)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -41,9 +41,9 @@ All URLs below return HTTP 200 and are publicly accessible.
 
 ## Examples (entity pages)
 
-- Example notice page (en): https://bodacc.io/en/annonces/A202601511039
-- Example company page (en): https://bodacc.io/en/entreprises/514494491
-- Example person page (en): https://bodacc.io/en/personnes/lafon-laura-397362
+- Example notice page (en): https://bodacc.io/en/notices/A202601511039-incorporation-107995821-081126-lebert-julien
+- Example company page (en): https://bodacc.io/en/companies/514494491-les-plaquistes-girondins
+- Example person page (en): https://bodacc.io/en/people/lafon-laura-397362
 
 ---
 *This file is part of the public BODACC-api repository. It lists only stable,

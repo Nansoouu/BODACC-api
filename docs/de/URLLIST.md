@@ -7,14 +7,14 @@ Alle URLs unten geben HTTP 200 zurück und sind öffentlich zugänglich.
 ## Website (mehrsprachig : 20 Sprachen, /de Standard)
 
 - Startseite: https://bodacc.io/de
-- Bekanntmachungen: https://bodacc.io/de/annonces
-- Unternehmen: https://bodacc.io/de/entreprises
-- Personen: https://bodacc.io/de/personnes
-- Akteure (Insolvenzverwalter): https://bodacc.io/de/acteurs
-- Preise: https://bodacc.io/de/tarifs
+- Bekanntmachungen: https://bodacc.io/de/bekanntmachungen
+- Unternehmen: https://bodacc.io/de/unternehmen
+- Personen: https://bodacc.io/de/personen
+- Akteure (Insolvenzverwalter): https://bodacc.io/de/akteure
+- Preise: https://bodacc.io/de/preise
 - Technologie / Open Data: https://bodacc.io/de/technologie
-- Regionen-Hub: https://bodacc.io/de/regions
-- Städte: https://bodacc.io/de/villes
+- Regionen-Hub: https://bodacc.io/de/regionen
+- Städte: https://bodacc.io/de/staedte
 
 ## Entdeckung & Feeds
 
@@ -23,11 +23,11 @@ Alle URLs unten geben HTTP 200 zurück und sind öffentlich zugänglich.
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (öffentlich, ohne Schlüssel)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@ Alle URLs unten geben HTTP 200 zurück und sind öffentlich zugänglich.
 
 ## Beispiele (Entitätsseiten)
 
-- Example company page (de): https://bodacc.io/de/entreprises/514494491
-- Example notice page (de): https://bodacc.io/de/annonces/A202601511039
+- Example company page (de): https://bodacc.io/de/unternehmen/514494491-les-plaquistes-girondins
+- Example notice page (de): https://bodacc.io/de/bekanntmachungen/A202601511039-grundung-107995821-110826-lebert-julien
 

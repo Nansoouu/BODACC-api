@@ -7,7 +7,7 @@
 объявление BODACC, связанное с компанией, её руководителями и её официальным источником. Бесплатно и
 открыто, на 20 языках.
 
-[**bodacc.io**](https://bodacc.io) · [Документация API](https://bodacc.io/ru/dokumentatsiya) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [Документация API](https://bodacc.io/ru/dokumentatsiya) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -63,7 +63,7 @@ BODACC (Bulletin Officiel des Annonces Civiles et Commerciales) — официа
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -74,7 +74,7 @@ BODACC (Bulletin Officiel des Annonces Civiles et Commerciales) — официа
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -139,7 +139,7 @@ REST, JSON, ключ не нужен на открытых endpoint'ах, до 5
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # Одно объявление, с его компаниями, его руководителями и его PDF
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # Компания по SIREN
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -253,7 +253,7 @@ BODACC выходит по рабочим дням, а не по выходны�
 
 - [BODACC.io](https://bodacc.io) — живой сайт
 - [Поиск компаний](https://bodacc.io/ru/kompanii) · [Официальные объявления](https://bodacc.io/ru/obyavleniya) · [Руководители](https://bodacc.io/ru/lyudi)
-- [Документация API](https://bodacc.io/ru/dokumentatsiya) · [Интерфейс Swagger](https://bodacc.io/api/bodacc/docs)
+- [Документация API](https://bodacc.io/ru/dokumentatsiya) · [Интерфейс Swagger](https://bodacc.io/api/swagger-ui)
 - [Тарифы](https://bodacc.io/ru/ceny) · [Технологии](https://bodacc.io/ru/tehnologiya)
 - [Список URL (многоязычный индекс)](URLLIST.md)
 

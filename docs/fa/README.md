@@ -6,7 +6,7 @@
 دعاوی ورشکستگی، فروش‌ها، حذف از ثبت — هر آگهی BODACC، پیوندخورده به شرکتش،
 مدیرانش و منبع رسمی‌اش. رایگان و باز، به 20 زبان.
 
-[**bodacc.io**](https://bodacc.io) · [مستندات API](https://bodacc.io/fa/asnad) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [مستندات API](https://bodacc.io/fa/asnad) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -63,7 +63,7 @@
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -74,7 +74,7 @@
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -139,7 +139,7 @@
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # یک آگهی، با شرکت‌هایش، مدیرانش و PDF آن
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # یک شرکت بر پایهٔ SIREN
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -194,7 +194,7 @@ curl "https://bodacc.io/api/bodacc/annonces?famille=collective&date_debut=2026-1
 **آیا API مربوط به BODACC رایگان است؟**
 
 نقاط پایانی باز رایگان‌اند و به کلید نیاز ندارند. برای استفادهٔ سنگین بسته‌های پولی وجود دارد:
-[قیمت‌ها را ببینید](https://bodacc.io/fa/tarifs).
+[قیمت‌ها را ببینید](https://bodacc.io/fa/gheimatha).
 
 **تفاوت BODACC و یک فهرست شرکت‌ها چیست؟**
 
@@ -251,9 +251,9 @@ curl "https://bodacc.io/api/bodacc/annonces?famille=collective&date_debut=2026-1
 ## 12. پیوندهای BODACC
 
 - [BODACC.io](https://bodacc.io) — سایت زنده
-- [جست‌وجوی شرکت‌ها](https://bodacc.io/fa/entreprises) · [آگهی‌های قانونی](https://bodacc.io/fa/annonces) · [مدیران](https://bodacc.io/fa/personnes)
-- [مستندات API](https://bodacc.io/fa/asnad) · [رابط Swagger](https://bodacc.io/api/bodacc/docs)
-- [قیمت‌ها](https://bodacc.io/fa/tarifs) · [فناوری](https://bodacc.io/fa/technologie)
+- [جست‌وجوی شرکت‌ها](https://bodacc.io/fa/sherkatha) · [آگهی‌های قانونی](https://bodacc.io/fa/etelaeyeh) · [مدیران](https://bodacc.io/fa/afrad)
+- [مستندات API](https://bodacc.io/fa/asnad) · [رابط Swagger](https://bodacc.io/api/swagger-ui)
+- [قیمت‌ها](https://bodacc.io/fa/gheimatha) · [فناوری](https://bodacc.io/fa/teknoloji)
 - [فهرست URLها (نمایهٔ چندزبانه)](URLLIST.md)
 
 ---

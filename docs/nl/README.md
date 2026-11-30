@@ -6,7 +6,7 @@
 jaarrekeningen, insolventieprocedures, verkopen, doorhalingen — elke bekendmaking van BODACC,
 gekoppeld aan haar bedrijf, haar bestuurders en haar officiële bron. Gratis en open, in 20 talen.
 
-[**bodacc.io**](https://bodacc.io) · [API-documentatie](https://bodacc.io/nl/documentatie) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [API-documentatie](https://bodacc.io/nl/documentatie) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -62,7 +62,7 @@ Elke bekendmaking bevat 23 velden. Hier is er een echte, precies zoals de BODACC
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -73,7 +73,7 @@ Elke bekendmaking bevat 23 velden. Hier is er een echte, precies zoals de BODACC
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -138,7 +138,7 @@ REST, JSON, geen sleutel nodig op open endpoints, tot 500 records per oproep, ge
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # Eén bekendmaking, met haar bedrijven, haar bestuurders en haar PDF
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # Een bedrijf op SIREN
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -253,7 +253,7 @@ de URL-lijst en de dagelijkse overzichten.
 
 - [BODACC.io](https://bodacc.io) — de live site
 - [Bedrijfszoekopdracht](https://bodacc.io/nl/bedrijven) · [Wettelijke bekendmakingen](https://bodacc.io/nl/aankondigingen) · [Bestuurders](https://bodacc.io/nl/personen)
-- [API-documentatie](https://bodacc.io/nl/documentatie) · [Swagger-interface](https://bodacc.io/api/bodacc/docs)
+- [API-documentatie](https://bodacc.io/nl/documentatie) · [Swagger-interface](https://bodacc.io/api/swagger-ui)
 - [Prijzen](https://bodacc.io/nl/prijzen) · [Technologie](https://bodacc.io/nl/technologie)
 - [URL-lijst (meertalige index)](URLLIST.md)
 

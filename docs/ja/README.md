@@ -6,7 +6,7 @@
 抹消まで、すべての BODACC 公告を、その企業、その役員、その公式ソースと結び付けています。無料で
 オープン、20 の言語に対応。
 
-[**bodacc.io**](https://bodacc.io) · [API ドキュメント](https://bodacc.io/ja/dokyumento) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [API ドキュメント](https://bodacc.io/ja/dokyumento) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -61,7 +61,7 @@ BODACC.io はその公報を、問い合わせできるデータベースに変�
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -72,7 +72,7 @@ BODACC.io はその公報を、問い合わせできるデータベースに変�
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -138,7 +138,7 @@ REST、JSON、オープンなエンドポイントにキーは不要、1 回の�
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # ひとつの公告を、その企業、役員、PDF とともに
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # SIREN による企業の取得
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -194,7 +194,7 @@ BODACC は営業日に発行され、週末には発行されません。BODACC.
 **BODACC API は無料ですか？**
 
 オープンなエンドポイントは無料で、キーは不要です。大量利用向けの有料プランがあります —
-[料金を見る](https://bodacc.io/ja/tarifs)。
+[料金を見る](https://bodacc.io/ja/ryoukin)。
 
 **BODACC と企業名鑑の違いは何ですか？**
 
@@ -251,9 +251,9 @@ BODACC は営業日に発行され、週末には発行されません。BODACC.
 ## 12. BODACC リンク
 
 - [BODACC.io](https://bodacc.io) — ライブサイト
-- [企業検索](https://bodacc.io/ja/entreprises) · [公告](https://bodacc.io/ja/annonces) · [役員](https://bodacc.io/ja/personnes)
-- [API ドキュメント](https://bodacc.io/ja/dokyumento) · [Swagger UI](https://bodacc.io/api/bodacc/docs)
-- [料金](https://bodacc.io/ja/tarifs) · [技術](https://bodacc.io/ja/technologie)
+- [企業検索](https://bodacc.io/ja/kaisha) · [公告](https://bodacc.io/ja/kokuji) · [役員](https://bodacc.io/ja/jinbutsu)
+- [API ドキュメント](https://bodacc.io/ja/dokyumento) · [Swagger UI](https://bodacc.io/api/swagger-ui)
+- [料金](https://bodacc.io/ja/ryoukin) · [技術](https://bodacc.io/ja/gijutsu)
 - [URL 一覧（多言語インデックス）](URLLIST.md)
 
 ---

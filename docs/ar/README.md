@@ -6,7 +6,7 @@
 وإجراءات العسر المالي، والبيوع، والشطب — كل إعلان من BODACC، مرتبط بشركته
 وبمسيّريه وبمصدره الرسمي. مجاني ومفتوح، بعشرين لغة.
 
-[**bodacc.io**](https://bodacc.io) · [وثائق الواجهة البرمجية](https://bodacc.io/ar/wathaiq) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [وثائق الواجهة البرمجية](https://bodacc.io/ar/wathaiq) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -61,7 +61,7 @@
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -72,7 +72,7 @@
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -137,7 +137,7 @@ REST، وJSON، ولا حاجة إلى مفتاح على نقاط النهاية
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # إعلان واحد، مع شركاته ومسيّريه وملفه PDF
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # شركة عبر رقم SIREN
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -193,7 +193,7 @@ curl "https://bodacc.io/api/bodacc/annonces?famille=collective&date_debut=2026-1
 **هل واجهة BODACC البرمجية مجانية؟**
 
 نقاط النهاية المفتوحة مجانية ولا تحتاج إلى مفتاح. وتوجد باقات مدفوعة للاستخدام الكثيف:
-[انظر الأسعار](https://bodacc.io/ar/tarifs).
+[انظر الأسعار](https://bodacc.io/ar/alasear).
 
 **ما الفرق بين BODACC ودليل الشركات؟**
 
@@ -249,9 +249,9 @@ curl "https://bodacc.io/api/bodacc/annonces?famille=collective&date_debut=2026-1
 ## 12. روابط BODACC
 
 - [BODACC.io](https://bodacc.io) — الموقع المباشر
-- [البحث عن الشركات](https://bodacc.io/ar/entreprises) · [الإعلانات القانونية](https://bodacc.io/ar/annonces) · [المسيّرون](https://bodacc.io/ar/personnes)
-- [وثائق الواجهة البرمجية](https://bodacc.io/ar/wathaiq) · [واجهة Swagger](https://bodacc.io/api/bodacc/docs)
-- [الأسعار](https://bodacc.io/ar/tarifs) · [التقنية](https://bodacc.io/ar/technologie)
+- [البحث عن الشركات](https://bodacc.io/ar/sharikat) · [الإعلانات القانونية](https://bodacc.io/ar/aelanawat) · [المسيّرون](https://bodacc.io/ar/ashkhas)
+- [وثائق الواجهة البرمجية](https://bodacc.io/ar/wathaiq) · [واجهة Swagger](https://bodacc.io/api/swagger-ui)
+- [الأسعار](https://bodacc.io/ar/alasear) · [التقنية](https://bodacc.io/ar/tiknulujia)
 - [قائمة العناوين (فهرس متعدد اللغات)](URLLIST.md)
 
 ---

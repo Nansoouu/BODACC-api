@@ -7,14 +7,14 @@
 ## 사이트 (다국어 : 20개 언어, 기본 /ko)
 
 - 홈: https://bodacc.io/ko
-- 공고: https://bodacc.io/ko/annonces
-- 기업: https://bodacc.io/ko/entreprises
-- 인물: https://bodacc.io/ko/personnes
-- 관계자 (파산관재인): https://bodacc.io/ko/acteurs
-- 요금: https://bodacc.io/ko/tarifs
-- 기술 / 오픈 데이터: https://bodacc.io/ko/technologie
-- 지역 허브: https://bodacc.io/ko/regions
-- 도시: https://bodacc.io/ko/villes
+- 공고: https://bodacc.io/ko/gong-go
+- 기업: https://bodacc.io/ko/hoesa
+- 인물: https://bodacc.io/ko/saram
+- 관계자 (파산관재인): https://bodacc.io/ko/haengwijadeul
+- 요금: https://bodacc.io/ko/gagyeokpyo
+- 기술 / 오픈 데이터: https://bodacc.io/ko/gisul
+- 지역 허브: https://bodacc.io/ko/jiyeok
+- 도시: https://bodacc.io/ko/doshi
 
 ## 탐색 및 피드
 
@@ -23,11 +23,11 @@
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (공개, 키 불필요)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@
 
 ## 예시 (엔터티 페이지)
 
-- Example company page (ko): https://bodacc.io/ko/entreprises/514494491
-- Example notice page (ko): https://bodacc.io/ko/annonces/A202601511039
+- Example company page (ko): https://bodacc.io/ko/hoesa/514494491-les-plaquistes-girondins
+- Example notice page (ko): https://bodacc.io/ko/gong-go/A202601511039-incorporation-107995821-110826-lebert-julien
 

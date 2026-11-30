@@ -7,14 +7,14 @@
 ## サイト（多言語 : 20言語、既定 /ja）
 
 - ホーム: https://bodacc.io/ja
-- 公告: https://bodacc.io/ja/annonces
-- 企業: https://bodacc.io/ja/entreprises
-- 人物: https://bodacc.io/ja/personnes
-- 関係者（破産管財人）: https://bodacc.io/ja/acteurs
-- 料金: https://bodacc.io/ja/tarifs
-- 技術 / オープンデータ: https://bodacc.io/ja/technologie
-- 地域ハブ: https://bodacc.io/ja/regions
-- 都市: https://bodacc.io/ja/villes
+- 公告: https://bodacc.io/ja/kokuji
+- 企業: https://bodacc.io/ja/kaisha
+- 人物: https://bodacc.io/ja/jinbutsu
+- 関係者（破産管財人）: https://bodacc.io/ja/yakusha
+- 料金: https://bodacc.io/ja/ryoukin
+- 技術 / オープンデータ: https://bodacc.io/ja/gijutsu
+- 地域ハブ: https://bodacc.io/ja/chiho
+- 都市: https://bodacc.io/ja/toshi
 
 ## 発見とフィード
 
@@ -23,11 +23,11 @@
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API（公開、キー不要）
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@
 
 ## 例（エンティティページ）
 
-- Example company page (ja): https://bodacc.io/ja/entreprises/514494491
-- Example notice page (ja): https://bodacc.io/ja/annonces/A202601511039
+- Example company page (ja): https://bodacc.io/ja/kaisha/514494491-les-plaquistes-girondins
+- Example notice page (ja): https://bodacc.io/ja/kokuji/A202601511039-incorporation-107995821-110826-lebert-julien
 

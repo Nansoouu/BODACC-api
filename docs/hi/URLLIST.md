@@ -7,14 +7,14 @@
 ## साइट (बहुभाषी : 20 भाषाएँ, डिफ़ॉल्ट /hi)
 
 - होम: https://bodacc.io/hi
-- सूचनाएँ: https://bodacc.io/hi/annonces
-- कंपनियाँ: https://bodacc.io/hi/entreprises
-- लोग: https://bodacc.io/hi/personnes
-- अभिनेता (दिवाला प्रबंधक): https://bodacc.io/hi/acteurs
-- मूल्य: https://bodacc.io/hi/tarifs
-- प्रौद्योगिकी / खुला डेटा: https://bodacc.io/hi/technologie
-- क्षेत्र हब: https://bodacc.io/hi/regions
-- शहर: https://bodacc.io/hi/villes
+- सूचनाएँ: https://bodacc.io/hi/soochanaen
+- कंपनियाँ: https://bodacc.io/hi/kampaniyan
+- लोग: https://bodacc.io/hi/log
+- अभिनेता (दिवाला प्रबंधक): https://bodacc.io/hi/kartadharta
+- मूल्य: https://bodacc.io/hi/keematen
+- प्रौद्योगिकी / खुला डेटा: https://bodacc.io/hi/pradyogiki
+- क्षेत्र हब: https://bodacc.io/hi/kshetraen
+- शहर: https://bodacc.io/hi/sahar
 
 ## खोज और फ़ीड
 
@@ -23,11 +23,11 @@
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (सार्वजनिक, बिना कुंजी)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@
 
 ## उदाहरण (इकाई पृष्ठ)
 
-- Example company page (hi): https://bodacc.io/hi/entreprises/514494491
-- Example notice page (hi): https://bodacc.io/hi/annonces/A202601511039
+- Example company page (hi): https://bodacc.io/hi/kampaniyan/514494491-les-plaquistes-girondins
+- Example notice page (hi): https://bodacc.io/hi/soochanaen/A202601511039-incorporation-107995821-110826-lebert-julien
 

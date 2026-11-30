@@ -7,14 +7,14 @@
 ## وب‌سایت (چندزبانه : ۲۰ زبان، پیش‌فرض /fa)
 
 - خانه: https://bodacc.io/fa
-- آگهی‌ها: https://bodacc.io/fa/annonces
-- شرکت‌ها: https://bodacc.io/fa/entreprises
-- افراد: https://bodacc.io/fa/personnes
-- بازیگران (مدیران تصفیه): https://bodacc.io/fa/acteurs
-- قیمت‌ها: https://bodacc.io/fa/tarifs
-- فناوری / داده باز: https://bodacc.io/fa/technologie
-- مرکز مناطق: https://bodacc.io/fa/regions
-- شهرها: https://bodacc.io/fa/villes
+- آگهی‌ها: https://bodacc.io/fa/etelaeyeh
+- شرکت‌ها: https://bodacc.io/fa/sherkatha
+- افراد: https://bodacc.io/fa/afrad
+- بازیگران (مدیران تصفیه): https://bodacc.io/fa/baazigaran
+- قیمت‌ها: https://bodacc.io/fa/gheimatha
+- فناوری / داده باز: https://bodacc.io/fa/teknoloji
+- مرکز مناطق: https://bodacc.io/fa/mantagheha
+- شهرها: https://bodacc.io/fa/shahrha
 
 ## کشف و فیدها
 
@@ -23,11 +23,11 @@
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (عمومی، بدون کلید)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@
 
 ## نمونه‌ها (صفحات موجودیت)
 
-- Example company page (fa): https://bodacc.io/fa/entreprises/514494491
-- Example notice page (fa): https://bodacc.io/fa/annonces/A202601511039
+- Example company page (fa): https://bodacc.io/fa/sherkatha/514494491-les-plaquistes-girondins
+- Example notice page (fa): https://bodacc.io/fa/etelaeyeh/A202601511039-incorporation-107995821-110826-lebert-julien
 

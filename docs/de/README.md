@@ -6,7 +6,7 @@
 Jahresabschlüsse, Insolvenzverfahren, Verkäufe, Löschungen — jede Bekanntmachung des BODACC, verknüpft
 mit ihrem Unternehmen, seinen Geschäftsführern und ihrer offiziellen Quelle. Kostenlos und offen, in 20 Sprachen.
 
-[**bodacc.io**](https://bodacc.io) · [Dokumentation der API](https://bodacc.io/de/dokumentation) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [Dokumentation der API](https://bodacc.io/de/dokumentation) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -61,7 +61,7 @@ Jede Bekanntmachung trägt 23 Felder. Hier ist eine echte, genau so, wie die API
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -72,7 +72,7 @@ Jede Bekanntmachung trägt 23 Felder. Hier ist eine echte, genau so, wie die API
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -138,7 +138,7 @@ paginiert über `offset`.
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # Eine einzelne Bekanntmachung, mit ihren Unternehmen, ihren Mandatsträgern und ihrem PDF
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # Ein Unternehmen nach SIREN
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -255,7 +255,7 @@ API-Referenz, die URL-Liste und die täglichen Zusammenfassungen.
 
 - [BODACC.io](https://bodacc.io) — die Live-Website
 - [Unternehmenssuche](https://bodacc.io/de/unternehmen) · [Bekanntmachungen](https://bodacc.io/de/bekanntmachungen) · [Mandatsträger](https://bodacc.io/de/personen)
-- [Dokumentation der API](https://bodacc.io/de/dokumentation) · [Swagger UI](https://bodacc.io/api/bodacc/docs)
+- [Dokumentation der API](https://bodacc.io/de/dokumentation) · [Swagger UI](https://bodacc.io/api/swagger-ui)
 - [Preise](https://bodacc.io/de/preise) · [Technologie](https://bodacc.io/de/technologie)
 - [URL-Liste (mehrsprachiger Index)](URLLIST.md)
 

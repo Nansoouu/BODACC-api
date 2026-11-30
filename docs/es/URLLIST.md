@@ -7,14 +7,14 @@ Todas las URLs devuelven HTTP 200 y son de acceso público.
 ## Sitio (multilingüe : 20 idiomas, /es por defecto)
 
 - Inicio: https://bodacc.io/es
-- Anuncios: https://bodacc.io/es/annonces
-- Empresas: https://bodacc.io/es/entreprises
-- Personas: https://bodacc.io/es/personnes
-- Actores (administradores judiciales): https://bodacc.io/es/acteurs
-- Tarifas: https://bodacc.io/es/tarifs
-- Tecnología / datos abiertos: https://bodacc.io/es/technologie
-- Hub de regiones: https://bodacc.io/es/regions
-- Ciudades: https://bodacc.io/es/villes
+- Anuncios: https://bodacc.io/es/anuncios
+- Empresas: https://bodacc.io/es/empresas
+- Personas: https://bodacc.io/es/personas
+- Actores (administradores judiciales): https://bodacc.io/es/actores
+- Tarifas: https://bodacc.io/es/precios
+- Tecnología / datos abiertos: https://bodacc.io/es/tecnologia
+- Hub de regiones: https://bodacc.io/es/regiones
+- Ciudades: https://bodacc.io/es/ciudades
 
 ## Descubrimiento y feeds
 
@@ -23,11 +23,11 @@ Todas las URLs devuelven HTTP 200 y son de acceso público.
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (pública, sin clave)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@ Todas las URLs devuelven HTTP 200 y son de acceso público.
 
 ## Ejemplos (páginas de entidades)
 
-- Example company page (es): https://bodacc.io/es/entreprises/514494491
-- Example notice page (es): https://bodacc.io/es/annonces/A202601511039
+- Example company page (es): https://bodacc.io/es/empresas/514494491-les-plaquistes-girondins
+- Example notice page (es): https://bodacc.io/es/anuncios/A202601511039-creacion-107995821-110826-lebert-julien
 

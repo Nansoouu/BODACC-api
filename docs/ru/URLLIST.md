@@ -7,14 +7,14 @@
 ## Сайт (многоязычный : 20 языков, /ru по умолчанию)
 
 - Главная: https://bodacc.io/ru
-- Объявления: https://bodacc.io/ru/annonces
-- Компании: https://bodacc.io/ru/entreprises
-- Люди: https://bodacc.io/ru/personnes
-- Акторы (арбитражные управляющие): https://bodacc.io/ru/acteurs
-- Тарифы: https://bodacc.io/ru/tarifs
-- Технологии / открытые данные: https://bodacc.io/ru/technologie
-- Хаб регионов: https://bodacc.io/ru/regions
-- Города: https://bodacc.io/ru/villes
+- Объявления: https://bodacc.io/ru/obyavleniya
+- Компании: https://bodacc.io/ru/kompanii
+- Люди: https://bodacc.io/ru/lyudi
+- Акторы (арбитражные управляющие): https://bodacc.io/ru/deyateli
+- Тарифы: https://bodacc.io/ru/ceny
+- Технологии / открытые данные: https://bodacc.io/ru/tehnologiya
+- Хаб регионов: https://bodacc.io/ru/regiony
+- Города: https://bodacc.io/ru/goroda
 
 ## Обнаружение и ленты
 
@@ -23,11 +23,11 @@
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (публичный, без ключа)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@
 
 ## Примеры (страницы сущностей)
 
-- Example company page (ru): https://bodacc.io/ru/entreprises/514494491
-- Example notice page (ru): https://bodacc.io/ru/annonces/A202601511039
+- Example company page (ru): https://bodacc.io/ru/kompanii/514494491-les-plaquistes-girondins
+- Example notice page (ru): https://bodacc.io/ru/obyavleniya/A202601511039-incorporation-107995821-110826-lebert-julien
 

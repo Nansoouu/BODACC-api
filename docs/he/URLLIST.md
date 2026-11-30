@@ -7,14 +7,14 @@
 ## האתר (רב-לשוני : 20 שפות, ברירת מחדל /he)
 
 - ראשי: https://bodacc.io/he
-- הודעות: https://bodacc.io/he/annonces
-- חברות: https://bodacc.io/he/entreprises
-- אנשים: https://bodacc.io/he/personnes
-- שחקנים (נאמני פשיטת רגל): https://bodacc.io/he/acteurs
-- מחירים: https://bodacc.io/he/tarifs
-- טכנולוגיה / נתונים פתוחים: https://bodacc.io/he/technologie
-- מרכז אזורים: https://bodacc.io/he/regions
-- ערים: https://bodacc.io/he/villes
+- הודעות: https://bodacc.io/he/odaot
+- חברות: https://bodacc.io/he/khavarot
+- אנשים: https://bodacc.io/he/anashim
+- שחקנים (נאמני פשיטת רגל): https://bodacc.io/he/shakhafim
+- מחירים: https://bodacc.io/he/mehirim
+- טכנולוגיה / נתונים פתוחים: https://bodacc.io/he/tehnologia
+- מרכז אזורים: https://bodacc.io/he/ehuzim
+- ערים: https://bodacc.io/he/arim
 
 ## גילוי ופידים
 
@@ -23,11 +23,11 @@
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (ציבורי, ללא מפתח)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@
 
 ## דוגמאות (דפי ישויות)
 
-- Example company page (he): https://bodacc.io/he/entreprises/514494491
-- Example notice page (he): https://bodacc.io/he/annonces/A202601511039
+- Example company page (he): https://bodacc.io/he/khavarot/514494491-les-plaquistes-girondins
+- Example notice page (he): https://bodacc.io/he/odaot/A202601511039-incorporation-107995821-110826-lebert-julien
 

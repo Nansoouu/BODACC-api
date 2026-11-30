@@ -6,7 +6,7 @@
 दिवाला कार्यवाही, बिक्री, नाम हटाना — BODACC की हर सूचना, अपनी कंपनी, अपने
 निदेशकों और अपने आधिकारिक स्रोत से जुड़ी हुई। मुफ़्त और खुला, 20 भाषाओं में।
 
-[**bodacc.io**](https://bodacc.io) · [API दस्तावेज़](https://bodacc.io/hi/dastavej) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [API दस्तावेज़](https://bodacc.io/hi/dastavej) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -61,7 +61,7 @@ BODACC आपको बताता है कि **कंपनी ने अ�
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -72,7 +72,7 @@ BODACC आपको बताता है कि **कंपनी ने अ�
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -137,7 +137,7 @@ REST, JSON, खुले एंडपॉइंट पर किसी कुं�
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # एक सूचना, उसकी कंपनियों, अधिकारियों और उसकी PDF के साथ
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # SIREN से एक कंपनी
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -193,7 +193,7 @@ BODACC कार्यदिवसों में प्रकाशित ह�
 **क्या BODACC API मुफ़्त है?**
 
 खुले एंडपॉइंट मुफ़्त हैं और उनके लिए कुंजी नहीं चाहिए। भारी उपयोग के लिए सशुल्क प्लान हैं:
-[कीमतें देखिए](https://bodacc.io/hi/tarifs)।
+[कीमतें देखिए](https://bodacc.io/hi/keematen)।
 
 **BODACC और कंपनी डायरेक्टरी में क्या फ़र्क़ है?**
 
@@ -251,9 +251,9 @@ BODACC.io पहचान भी देता है।
 ## 12. BODACC लिंक
 
 - [BODACC.io](https://bodacc.io) — लाइव साइट
-- [कंपनी खोज](https://bodacc.io/hi/entreprises) · [कानूनी सूचनाएँ](https://bodacc.io/hi/annonces) · [निदेशक](https://bodacc.io/hi/personnes)
-- [API दस्तावेज़](https://bodacc.io/hi/dastavej) · [Swagger UI](https://bodacc.io/api/bodacc/docs)
-- [कीमतें](https://bodacc.io/hi/tarifs) · [प्रौद्योगिकी](https://bodacc.io/hi/technologie)
+- [कंपनी खोज](https://bodacc.io/hi/kampaniyan) · [कानूनी सूचनाएँ](https://bodacc.io/hi/soochanaen) · [निदेशक](https://bodacc.io/hi/log)
+- [API दस्तावेज़](https://bodacc.io/hi/dastavej) · [Swagger UI](https://bodacc.io/api/swagger-ui)
+- [कीमतें](https://bodacc.io/hi/keematen) · [प्रौद्योगिकी](https://bodacc.io/hi/pradyogiki)
 - [URL सूची (बहुभाषी इंडेक्स)](URLLIST.md)
 
 ---

@@ -7,14 +7,14 @@ Todos os URLs abaixo retornam HTTP 200 e são publicamente acessíveis.
 ## Site (multilíngue : 20 idiomas, /pt padrão)
 
 - Início: https://bodacc.io/pt
-- Anúncios: https://bodacc.io/pt/annonces
-- Empresas: https://bodacc.io/pt/entreprises
-- Pessoas: https://bodacc.io/pt/personnes
-- Atores (administradores judiciais): https://bodacc.io/pt/acteurs
-- Preços: https://bodacc.io/pt/tarifs
-- Tecnologia / dados abertos: https://bodacc.io/pt/technologie
-- Hub de regiões: https://bodacc.io/pt/regions
-- Cidades: https://bodacc.io/pt/villes
+- Anúncios: https://bodacc.io/pt/anuncios
+- Empresas: https://bodacc.io/pt/empresas
+- Pessoas: https://bodacc.io/pt/pessoas
+- Atores (administradores judiciais): https://bodacc.io/pt/atores
+- Preços: https://bodacc.io/pt/precos
+- Tecnologia / dados abertos: https://bodacc.io/pt/tecnologia
+- Hub de regiões: https://bodacc.io/pt/regioes
+- Cidades: https://bodacc.io/pt/cidades
 
 ## Descoberta e feeds
 
@@ -23,11 +23,11 @@ Todos os URLs abaixo retornam HTTP 200 e são publicamente acessíveis.
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (pública, sem chave)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@ Todos os URLs abaixo retornam HTTP 200 e são publicamente acessíveis.
 
 ## Exemplos (páginas de entidades)
 
-- Example company page (pt): https://bodacc.io/pt/entreprises/514494491
-- Example notice page (pt): https://bodacc.io/pt/annonces/A202601511039
+- Example company page (pt): https://bodacc.io/pt/empresas/514494491-les-plaquistes-girondins
+- Example notice page (pt): https://bodacc.io/pt/anuncios/A202601511039-criacao-de-empresa-107995821-110826-lebert-julien
 

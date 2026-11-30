@@ -6,7 +6,7 @@
 de cuentas, procedimientos colectivos, ventas, cancelaciones — cada anuncio del BODACC, vinculado a su
 empresa, a sus directivos y a su fuente oficial. Gratis y abierto, en 20 idiomas.
 
-[**bodacc.io**](https://bodacc.io) · [Documentación de la API](https://bodacc.io/es/documentacion) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [Documentación de la API](https://bodacc.io/es/documentacion) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -61,7 +61,7 @@ Cada anuncio lleva 23 campos. Aquí tienes uno real, exactamente como lo devuelv
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -72,7 +72,7 @@ Cada anuncio lleva 23 campos. Aquí tienes uno real, exactamente como lo devuelv
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -136,7 +136,7 @@ REST, JSON, sin clave en los endpoints abiertos, hasta 500 registros por llamada
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # Un solo anuncio, con sus empresas, sus directivos y su PDF
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # Una empresa por SIREN
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -249,7 +249,7 @@ la API, la lista de URLs y los resúmenes diarios.
 
 - [BODACC.io](https://bodacc.io) — el sitio en directo
 - [Búsqueda de empresas](https://bodacc.io/es/empresas) · [Anuncios legales](https://bodacc.io/es/anuncios) · [Directivos](https://bodacc.io/es/personas)
-- [Documentación de la API](https://bodacc.io/es/documentacion) · [Interfaz Swagger](https://bodacc.io/api/bodacc/docs)
+- [Documentación de la API](https://bodacc.io/es/documentacion) · [Interfaz Swagger](https://bodacc.io/api/swagger-ui)
 - [Precios](https://bodacc.io/es/precios) · [Tecnología](https://bodacc.io/es/tecnologia)
 - [Lista de URLs (índice multilingüe)](URLLIST.md)
 

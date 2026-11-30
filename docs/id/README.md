@@ -6,7 +6,7 @@
 keuangan, prosedur kepailitan, penjualan, penghapusan: setiap pengumuman BODACC, terkait dengan
 perusahaannya, para pengurusnya, dan sumber resminya. Gratis dan terbuka, dalam 20 bahasa.
 
-[**bodacc.io**](https://bodacc.io) · [Dokumentasi API](https://bodacc.io/id/dokumentasi) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [Dokumentasi API](https://bodacc.io/id/dokumentasi) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -65,7 +65,7 @@ oleh API BODACC:
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -76,7 +76,7 @@ oleh API BODACC:
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -143,7 +143,7 @@ melalui `offset`.
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # Satu pengumuman, dengan perusahaannya, para pengurusnya, dan PDF-nya
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # Sebuah perusahaan berdasarkan SIREN
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -200,7 +200,7 @@ menautkan kembali ke sumber resminya.
 **Apakah API BODACC gratis?**
 
 Endpoint terbuka gratis dan tidak memerlukan kunci. Tersedia paket berbayar untuk penggunaan berat —
-[lihat harga](https://bodacc.io/id/tarifs).
+[lihat harga](https://bodacc.io/id/harga).
 
 **Apa perbedaan antara BODACC dan direktori perusahaan?**
 
@@ -258,9 +258,9 @@ API, daftar URL, dan rekap harian.
 ## 12. Tautan BODACC
 
 - [BODACC.io](https://bodacc.io) — situs langsung
-- [Pencarian perusahaan](https://bodacc.io/id/entreprises) · [Pengumuman resmi](https://bodacc.io/id/annonces) · [Direksi](https://bodacc.io/id/personnes)
-- [Dokumentasi API](https://bodacc.io/id/dokumentasi) · [Antarmuka Swagger](https://bodacc.io/api/bodacc/docs)
-- [Harga](https://bodacc.io/id/tarifs) · [Teknologi](https://bodacc.io/id/technologie)
+- [Pencarian perusahaan](https://bodacc.io/id/perusahaan) · [Pengumuman resmi](https://bodacc.io/id/pengumuman) · [Direksi](https://bodacc.io/id/orang)
+- [Dokumentasi API](https://bodacc.io/id/dokumentasi) · [Antarmuka Swagger](https://bodacc.io/api/swagger-ui)
+- [Harga](https://bodacc.io/id/harga) · [Teknologi](https://bodacc.io/id/teknologi)
 - [Daftar URL (indeks multibahasa)](URLLIST.md)
 
 ---

@@ -7,14 +7,14 @@ Semua URL di bawah mengembalikan HTTP 200 dan dapat diakses publik.
 ## Situs (multibahasa : 20 bahasa, /id default)
 
 - Beranda: https://bodacc.io/id
-- Pengumuman: https://bodacc.io/id/annonces
-- Perusahaan: https://bodacc.io/id/entreprises
-- Orang: https://bodacc.io/id/personnes
-- Aktor (kurator): https://bodacc.io/id/acteurs
-- Harga: https://bodacc.io/id/tarifs
-- Teknologi / data terbuka: https://bodacc.io/id/technologie
-- Hub wilayah: https://bodacc.io/id/regions
-- Kota: https://bodacc.io/id/villes
+- Pengumuman: https://bodacc.io/id/pengumuman
+- Perusahaan: https://bodacc.io/id/perusahaan
+- Orang: https://bodacc.io/id/orang
+- Aktor (kurator): https://bodacc.io/id/aktor
+- Harga: https://bodacc.io/id/harga
+- Teknologi / data terbuka: https://bodacc.io/id/teknologi
+- Hub wilayah: https://bodacc.io/id/wilayah
+- Kota: https://bodacc.io/id/kota
 
 ## Penemuan & feed
 
@@ -23,11 +23,11 @@ Semua URL di bawah mengembalikan HTTP 200 dan dapat diakses publik.
 - robots.txt: https://bodacc.io/robots.txt
 - llms.txt (for AI agents): https://bodacc.io/llms.txt
 - ads.txt: https://bodacc.io/ads.txt
-- OpenAPI spec: https://bodacc.io/api/bodacc/openapi.json
+- OpenAPI spec: https://bodacc.io/api/openapi.json
 
 ## API (publik, tanpa kunci)
 
-- Base: https://bodacc.io/api/bodacc
+- Base: https://bodacc.io/api/docs
 - Notices search: https://bodacc.io/api/bodacc/annonces?limit=20
 - Notice detail: https://bodacc.io/api/bodacc/annonces/A202601511039
 - Companies search: https://bodacc.io/api/bodacc/entreprises?q=paris&limit=20
@@ -40,6 +40,6 @@ Semua URL di bawah mengembalikan HTTP 200 dan dapat diakses publik.
 
 ## Contoh (halaman entitas)
 
-- Example company page (id): https://bodacc.io/id/entreprises/514494491
-- Example notice page (id): https://bodacc.io/id/annonces/A202601511039
+- Example company page (id): https://bodacc.io/id/perusahaan/514494491-les-plaquistes-girondins
+- Example notice page (id): https://bodacc.io/id/pengumuman/A202601511039-pendirian-perusahaan-107995821-110826-lebert-julien
 

@@ -5,7 +5,7 @@
 **法国企业的每一份公告，实时呈现。** 设立、变更、账目提交、破产程序、出售、注销：每一份 BODACC
 公告，都与所属企业、其管理人员及其官方来源相关联。免费开放，支持 20 种语言。
 
-[**bodacc.io**](https://bodacc.io) · [API 文档](https://bodacc.io/zh/wendang) · [Swagger](https://bodacc.io/api/bodacc/docs) · [RSS](https://bodacc.io/rss.xml)
+[**bodacc.io**](https://bodacc.io) · [API 文档](https://bodacc.io/zh/wendang) · [Swagger](https://bodacc.io/api/swagger-ui) · [RSS](https://bodacc.io/rss.xml)
 
 </div>
 
@@ -60,7 +60,7 @@ BODACC（Bulletin Officiel des Annonces Civiles et Commerciales）是记录法�
 
 ```json
 {
-  "id": "C202601972306",
+  "id": "C2026021815184",
   "dateparution": "2026-10-14",
   "familleavis": "dpc",
   "familleavis_lib": "Dépôts des comptes",
@@ -71,7 +71,7 @@ BODACC（Bulletin Officiel des Annonces Civiles et Commerciales）是记录法�
   "departement_nom_officiel": "La Réunion",
   "tribunal": "Greffe du Tribunal Mixte de Commerce de saint-pierre",
   "registre": ["988208435", "988 208 435"],
-  "url": "https://bodacc.io/fr/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+  "url": "https://bodacc.io/fr/annonces/C2026021815184-depot-comptes-891082273-131126-taxi-lutece"
 }
 ```
 
@@ -133,7 +133,7 @@ REST、JSON，开放端点无需密钥，每次调用最多 500 条记录，通�
 curl "https://bodacc.io/api/bodacc/annonces?limit=100"
 
 # 单条公告，含其企业、管理人员与 PDF
-curl "https://bodacc.io/api/bodacc/annonces/C202601972306-depot-comptes-988208435-141026-holding-biiz"
+curl "https://bodacc.io/api/bodacc/annonces/C2026021815184"
 
 # 按 SIREN 查询企业
 curl "https://bodacc.io/api/bodacc/entreprises/552081317"
@@ -186,7 +186,7 @@ BODACC 在工作日出版，周末不出。BODACC.io 收集每一期，并在**�
 
 **BODACC API 免费吗？**
 
-开放端点免费，且无需密钥。高频使用有付费方案 — [查看价格](https://bodacc.io/zh/tarifs)。
+开放端点免费，且无需密钥。高频使用有付费方案 — [查看价格](https://bodacc.io/zh/jiagebiao)。
 
 **BODACC 与企业名录有什么区别？**
 
@@ -240,9 +240,9 @@ BODACC 在工作日出版，周末不出。BODACC.io 收集每一期，并在**�
 ## 12. BODACC 链接
 
 - [BODACC.io](https://bodacc.io) — 实时网站
-- [企业搜索](https://bodacc.io/zh/entreprises) · [公告](https://bodacc.io/zh/annonces) · [管理人员](https://bodacc.io/zh/personnes)
-- [API 文档](https://bodacc.io/zh/wendang) · [Swagger UI](https://bodacc.io/api/bodacc/docs)
-- [价格](https://bodacc.io/zh/tarifs) · [技术](https://bodacc.io/zh/technologie)
+- [企业搜索](https://bodacc.io/zh/gongsi) · [公告](https://bodacc.io/zh/gonggao) · [管理人员](https://bodacc.io/zh/renyuan)
+- [API 文档](https://bodacc.io/zh/wendang) · [Swagger UI](https://bodacc.io/api/swagger-ui)
+- [价格](https://bodacc.io/zh/jiagebiao) · [技术](https://bodacc.io/zh/jishu)
 - [网址列表（多语言索引）](URLLIST.md)
 
 ---
