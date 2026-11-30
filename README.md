@@ -23,7 +23,7 @@ Those figures are not copy-pasted: they are **served live by the BODACC API itse
 [`/api/bodacc/stats/counts-formatted`](https://bodacc.io/api/bodacc/stats/counts-formatted).
 Check them yourself, then check them again tomorrow.
 
-**Today** (27 November 2026): **13 067 notices** — most common family: Dépôts des comptes (4333).
+**Today** (29 November 2026): **22 601 notices** — most common family: Radiations (8128).
 
 | BODACC family | Notices today |
 |---|---|
