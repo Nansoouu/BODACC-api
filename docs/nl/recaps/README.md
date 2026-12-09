@@ -6,6 +6,7 @@ De dagelijkse overzichten gepubliceerd op BODACC.io, met een directe link naar e
 
 | Datum | Artikel |
 |---|---|
+| 9 décembre 2026 | [Le BODACC du 9 décembre 2026](https://bodacc.io/nl/nieuws/recapitulatif-complet-bodacc-09-12-2026) |
 | 8 décembre 2026 | [Le BODACC du 8 décembre 2026](https://bodacc.io/nl/nieuws/recapitulatif-complet-bodacc-08-12-2026) |
 | 6 décembre 2026 | [Le BODACC du 6 décembre 2026](https://bodacc.io/nl/nieuws/recapitulatif-complet-bodacc-06-12-2026) |
 | 18 novembre 2026 | [Récapitulatif du 18 novembre 2026](https://bodacc.io/nl/nieuws/recapitulatif-complet-bodacc-18-11-2026) |
