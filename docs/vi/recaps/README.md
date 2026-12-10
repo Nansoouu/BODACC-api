@@ -6,6 +6,7 @@ Các bản tóm tắt hàng ngày được đăng trên BODACC.io, kèm liên k�
 
 | Ngày | Bài viết |
 |---|---|
+| 10 décembre 2026 | [Le BODACC du 10 décembre 2026](https://bodacc.io/vi/tin-tuc/recapitulatif-complet-bodacc-10-12-2026) |
 | 9 décembre 2026 | [Le BODACC du 9 décembre 2026](https://bodacc.io/vi/tin-tuc/recapitulatif-complet-bodacc-09-12-2026) |
 | 8 décembre 2026 | [Le BODACC du 8 décembre 2026](https://bodacc.io/vi/tin-tuc/recapitulatif-complet-bodacc-08-12-2026) |
 | 6 décembre 2026 | [Le BODACC du 6 décembre 2026](https://bodacc.io/vi/tin-tuc/recapitulatif-complet-bodacc-06-12-2026) |
