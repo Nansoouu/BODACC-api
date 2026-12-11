@@ -6,6 +6,7 @@ Los resúmenes diarios publicados en BODACC.io, con enlaces directos a cada trad
 
 | Fecha | Artículo |
 |---|---|
+| 11 décembre 2026 | [Le BODACC du 11 décembre 2026](https://bodacc.io/es/noticias/recapitulatif-complet-bodacc-11-12-2026) |
 | 10 décembre 2026 | [Le BODACC du 10 décembre 2026](https://bodacc.io/es/noticias/recapitulatif-complet-bodacc-10-12-2026) |
 | 9 décembre 2026 | [Le BODACC du 9 décembre 2026](https://bodacc.io/es/noticias/recapitulatif-complet-bodacc-09-12-2026) |
 | 8 décembre 2026 | [Le BODACC du 8 décembre 2026](https://bodacc.io/es/noticias/recapitulatif-complet-bodacc-08-12-2026) |
