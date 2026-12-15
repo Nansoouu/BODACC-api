@@ -6,6 +6,7 @@
 
 | تاريخ | المقال |
 |---|---|
+| 15 décembre 2026 | [Récapitulatif du 15 décembre 2026](https://bodacc.io/fa/khabarha/recapitulatif-complet-bodacc-15-12-2026) |
 | 12 décembre 2026 | [Récapitulatif du 12 décembre 2026](https://bodacc.io/fa/khabarha/recapitulatif-complet-bodacc-13-12-2026) |
 | 11 décembre 2026 | [Le BODACC du 11 décembre 2026](https://bodacc.io/fa/khabarha/recapitulatif-complet-bodacc-11-12-2026) |
 | 10 décembre 2026 | [Le BODACC du 10 décembre 2026](https://bodacc.io/fa/khabarha/recapitulatif-complet-bodacc-10-12-2026) |
