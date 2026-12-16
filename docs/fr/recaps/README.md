@@ -6,6 +6,7 @@ Les récapitulatifs quotidiens publiés sur BODACC.io, avec un lien direct vers 
 
 | Date | Récapitulatif |
 |---|---|
+| 16 décembre 2026 | [Le BODACC du 16 décembre 2026](https://bodacc.io/fr/actualites/recapitulatif-complet-bodacc-16-12-2026) |
 | 15 décembre 2026 | [Le BODACC du 15 décembre 2026](https://bodacc.io/fr/actualites/recapitulatif-complet-bodacc-15-12-2026) |
 | 13 décembre 2026 | [Le BODACC du 13 décembre 2026](https://bodacc.io/fr/actualites/recapitulatif-complet-bodacc-13-12-2026) |
 | 11 décembre 2026 | [Le BODACC du 11 décembre 2026](https://bodacc.io/fr/actualites/recapitulatif-complet-bodacc-11-12-2026) |
