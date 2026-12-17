@@ -6,6 +6,7 @@ BODACC.io'da yayınlanan günlük özetler, her dil sürümüne doğrudan bağla
 
 | Tarih | Makale |
 |---|---|
+| 17 décembre 2026 | [Récapitulatif du 17 décembre 2026](https://bodacc.io/tr/haberler/recapitulatif-complet-bodacc-17-12-2026) |
 | 15 décembre 2026 | [Récapitulatif du 15 décembre 2026](https://bodacc.io/tr/haberler/recapitulatif-complet-bodacc-16-12-2026) |
 | 15 décembre 2026 | [Récapitulatif du 15 décembre 2026](https://bodacc.io/tr/haberler/recapitulatif-complet-bodacc-15-12-2026) |
 | 12 décembre 2026 | [Récapitulatif du 12 décembre 2026](https://bodacc.io/tr/haberler/recapitulatif-complet-bodacc-13-12-2026) |
