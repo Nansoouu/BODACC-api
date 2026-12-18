@@ -6,6 +6,7 @@ The daily roundups published on BODACC.io, with direct links to each language ve
 
 | Date | Roundup |
 |---|---|
+| 18 décembre 2026 | [Le BODACC du 18 décembre 2026](https://bodacc.io/en/news/recapitulatif-complet-bodacc-18-12-2026) |
 | 17 décembre 2026 | [Le BODACC du 17 décembre 2026](https://bodacc.io/en/news/recapitulatif-complet-bodacc-17-12-2026) |
 | 16 décembre 2026 | [Le BODACC du 16 décembre 2026](https://bodacc.io/en/news/recapitulatif-complet-bodacc-16-12-2026) |
 | 15 décembre 2026 | [Le BODACC du 15 décembre 2026](https://bodacc.io/en/news/recapitulatif-complet-bodacc-15-12-2026) |

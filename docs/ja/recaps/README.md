@@ -6,6 +6,7 @@ BODACC.io に掲載された日次まとめ。各言語版への直接リンク�
 
 | 日付 | 記事 |
 |---|---|
+| 17 décembre 2026 | [Récapitulatif du 17 décembre 2026](https://bodacc.io/ja/nyusu/recapitulatif-complet-bodacc-18-12-2026) |
 | 17 décembre 2026 | [Récapitulatif du 17 décembre 2026](https://bodacc.io/ja/nyusu/recapitulatif-complet-bodacc-17-12-2026) |
 | 15 décembre 2026 | [Récapitulatif du 15 décembre 2026](https://bodacc.io/ja/nyusu/recapitulatif-complet-bodacc-16-12-2026) |
 | 15 décembre 2026 | [Récapitulatif du 15 décembre 2026](https://bodacc.io/ja/nyusu/recapitulatif-complet-bodacc-15-12-2026) |

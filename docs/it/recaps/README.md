@@ -6,6 +6,7 @@ I riepiloghi giornalieri pubblicati su BODACC.io, con collegamento diretto a ogn
 
 | Data | Articolo |
 |---|---|
+| 17 décembre 2026 | [Récapitulatif du 17 décembre 2026](https://bodacc.io/it/notizie/recapitulatif-complet-bodacc-18-12-2026) |
 | 17 décembre 2026 | [Récapitulatif du 17 décembre 2026](https://bodacc.io/it/notizie/recapitulatif-complet-bodacc-17-12-2026) |
 | 15 décembre 2026 | [Récapitulatif du 15 décembre 2026](https://bodacc.io/it/notizie/recapitulatif-complet-bodacc-16-12-2026) |
 | 15 décembre 2026 | [Récapitulatif du 15 décembre 2026](https://bodacc.io/it/notizie/recapitulatif-complet-bodacc-15-12-2026) |
