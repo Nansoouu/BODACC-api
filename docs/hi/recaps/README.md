@@ -6,6 +6,7 @@ BODACC.io पर प्रकाशित दैनिक सारांश, �
 
 | दिनांक | लेख |
 |---|---|
+| 22 décembre 2026 | [Récapitulatif du 22 décembre 2026](https://bodacc.io/hi/samachar/recapitulatif-complet-bodacc-22-12-2026) |
 | 20 décembre 2026 | [Récapitulatif du 20 décembre 2026](https://bodacc.io/hi/samachar/recapitulatif-complet-bodacc-20-12-2026) |
 | 17 décembre 2026 | [Récapitulatif du 17 décembre 2026](https://bodacc.io/hi/samachar/recapitulatif-complet-bodacc-18-12-2026) |
 | 17 décembre 2026 | [Récapitulatif du 17 décembre 2026](https://bodacc.io/hi/samachar/recapitulatif-complet-bodacc-17-12-2026) |

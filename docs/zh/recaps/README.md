@@ -6,6 +6,7 @@ BODACC.io 上发布的每日汇总，包含每个语言版本的直接链接。
 
 | 日期 | 文章 |
 |---|---|
+| 22 décembre 2026 | [Récapitulatif du 22 décembre 2026](https://bodacc.io/zh/xinwen/recapitulatif-complet-bodacc-22-12-2026) |
 | 20 décembre 2026 | [Récapitulatif du 20 décembre 2026](https://bodacc.io/zh/xinwen/recapitulatif-complet-bodacc-20-12-2026) |
 | 17 décembre 2026 | [Récapitulatif du 17 décembre 2026](https://bodacc.io/zh/xinwen/recapitulatif-complet-bodacc-18-12-2026) |
 | 17 décembre 2026 | [Récapitulatif du 17 décembre 2026](https://bodacc.io/zh/xinwen/recapitulatif-complet-bodacc-17-12-2026) |

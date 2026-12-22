@@ -6,6 +6,7 @@ Codzienne podsumowania publikowane na BODACC.io, z bezpośrednim linkiem do każ
 
 | Data | Artykuł |
 |---|---|
+| 22 décembre 2026 | [Récapitulatif du 22 décembre 2026](https://bodacc.io/pl/aktualnosci/recapitulatif-complet-bodacc-22-12-2026) |
 | 20 décembre 2026 | [Récapitulatif du 20 décembre 2026](https://bodacc.io/pl/aktualnosci/recapitulatif-complet-bodacc-20-12-2026) |
 | 17 décembre 2026 | [Récapitulatif du 17 décembre 2026](https://bodacc.io/pl/aktualnosci/recapitulatif-complet-bodacc-18-12-2026) |
 | 17 décembre 2026 | [Récapitulatif du 17 décembre 2026](https://bodacc.io/pl/aktualnosci/recapitulatif-complet-bodacc-17-12-2026) |
