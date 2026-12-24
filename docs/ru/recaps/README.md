@@ -6,6 +6,7 @@
 
 | Дата | Статья |
 |---|---|
+| 23 décembre 2026 | [Récapitulatif du 23 décembre 2026](https://bodacc.io/ru/novosti/recapitulatif-complet-bodacc-24-12-2026) |
 | 22 décembre 2026 | [Récapitulatif du 22 décembre 2026](https://bodacc.io/ru/novosti/recapitulatif-complet-bodacc-23-12-2026) |
 | 22 décembre 2026 | [Récapitulatif du 22 décembre 2026](https://bodacc.io/ru/novosti/recapitulatif-complet-bodacc-22-12-2026) |
 | 20 décembre 2026 | [Récapitulatif du 20 décembre 2026](https://bodacc.io/ru/novosti/recapitulatif-complet-bodacc-20-12-2026) |
