@@ -24,3 +24,4 @@ Règles :
 [x] 2026-10-15 01:44 | docs/nl/README.md docs/pl/README.md docs/ru/README.md docs/tr/README.md docs/uk/README.md | docs : accueil nl pl ru tr uk
 [x] 2026-10-15 19:00 | docs/en/README.md | docs : accueil en
 [x] 2026-11-30 16:05 | README.md URLLIST.md docs/**/README.md docs/**/URLLIST.md | liens alignes sur les URL reellement en 200 : 309 redirections (301/308) remplacees par leur cible finale, 21 appels d API ramenes a l ID seul (/api/bodacc/annonces/{id} — le slug complet repondait 404), 21 liens /api/bodacc -> /api/docs ; exemple d annonce invente (C202601972306, 404) remplace par une annonce reelle (C2026021815184). Controle : 1587/1589 liens en 200 (restent un point de fin de phrase et le gabarit {locale}).
+[x] 2026-12-25 14:25 | README.md docs | docs : corrige 1200 liens relatifs casses dans les 20 README traduits (docs/x -> ../x), chiffres live mis a jour (51 874 014 / 30 135 354 / 5 683 683 / 1 739 935), retire la ligne Today perimee
