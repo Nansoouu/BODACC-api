@@ -24,16 +24,6 @@ Diese Zahlen sind nicht abgeschrieben: Sie werden **live von der API BODACC selb
 Prüfen Sie es selbst, und prüfen Sie es morgen noch einmal.
 
 
-| Familie BODACC | Bekanntmachungen heute |
-|---|---|
-| Jahresabschlüsse | 2 306 |
-| Gründungen | 1 415 |
-| Änderungen | 1 193 |
-| Löschungen | 500 |
-| Insolvenzverfahren | 323 |
-| Eintragungen | 118 |
-| Verkäufe und Übertragungen | 65 |
-
 ## 2. Was Ihnen die API BODACC bietet
 
 Das BODACC (Bulletin Officiel des Annonces Civiles et Commerciales) ist das offizielle Journal des

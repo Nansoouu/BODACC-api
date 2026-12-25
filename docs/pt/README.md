@@ -24,16 +24,6 @@ Esses números não são copiados e colados: são **servidos ao vivo pela própr
 Confira você mesmo, e confira de novo amanhã.
 
 
-| Família BODACC | Anúncios de hoje |
-|---|---|
-| Depósitos de contas | 2 306 |
-| Criações | 1 415 |
-| Modificações | 1 193 |
-| Baixas | 500 |
-| Processos coletivos | 323 |
-| Inscrições | 118 |
-| Vendas e transmissões | 65 |
-
 ## 2. O que a API BODACC oferece
 
 O BODACC (Bulletin Officiel des Annonces Civiles et Commerciales) é o jornal oficial da vida jurídica das

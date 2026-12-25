@@ -24,16 +24,6 @@ Those figures are not copy-pasted: they are **served live by the BODACC API itse
 Check them yourself, then check them again tomorrow.
 
 
-| BODACC family | Notices today |
-|---|---|
-| Accounts filings | 2 306 |
-| Incorporations | 1 415 |
-| Amendments | 1 193 |
-| Strike-offs | 500 |
-| Insolvency proceedings | 323 |
-| Registrations | 118 |
-| Sales and transfers | 65 |
-
 ## 2. What the BODACC API gives you
 
 The BODACC (Bulletin Officiel des Annonces Civiles et Commerciales) is the official journal of French

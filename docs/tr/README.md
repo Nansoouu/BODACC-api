@@ -24,16 +24,6 @@ Bu rakamlar kopyala yapıştır değildir: **doğrudan BODACC API tarafından ca
 Kendiniz kontrol edin, sonra yarın yeniden kontrol edin.
 
 
-| BODACC ailesi | Bugünkü ilanlar |
-|---|---|
-| Finansal tablo beyanları | 2 306 |
-| Şirket kuruluşları | 1 415 |
-| Değişiklikler | 1 193 |
-| Kayıt silme işlemleri | 500 |
-| İflas prosedürleri | 323 |
-| Tescil işlemleri | 118 |
-| Satışlar ve devirler | 65 |
-
 ## 2. BODACC API size neler sunar
 
 BODACC (Bulletin Officiel des Annonces Civiles et Commerciales), Fransız şirket yaşamının resmî

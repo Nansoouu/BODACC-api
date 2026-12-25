@@ -25,16 +25,6 @@ sendiri**, di
 Periksa sendiri, lalu periksa lagi besok.
 
 
-| Famili BODACC | Pengumuman hari ini |
-|---|---|
-| Penyampaian laporan keuangan | 2 306 |
-| Pendirian | 1 415 |
-| Perubahan | 1 193 |
-| Penghapusan | 500 |
-| Prosedur kepailitan | 323 |
-| Pendaftaran | 118 |
-| Penjualan dan pengalihan | 65 |
-
 ## 2. Apa yang diberikan API BODACC kepada Anda
 
 BODACC (Bulletin Officiel des Annonces Civiles et Commerciales) adalah jurnal resmi kehidupan

@@ -23,16 +23,6 @@
 请亲自核对，明天再核对一次。
 
 
-| BODACC 类别 | 今日公告 |
-|---|---|
-| 账目提交 | 2 306 |
-| 设立 | 1 415 |
-| 变更 | 1 193 |
-| 注销 | 500 |
-| 破产程序 | 323 |
-| 商业登记 | 118 |
-| 出售与转让 | 65 |
-
 ## 2. BODACC API 能为您提供什么
 
 BODACC（Bulletin Officiel des Annonces Civiles et Commerciales）是记录法国企业活动的官方公报。

@@ -24,16 +24,6 @@ Die cijfers zijn niet gekopieerd en geplakt: ze worden **live geleverd door de B
 Controleer ze zelf, en controleer ze morgen opnieuw.
 
 
-| Familie van BODACC | Bekendmakingen vandaag |
-|---|---|
-| Deponering van jaarrekeningen | 2 306 |
-| Oprichtingen | 1 415 |
-| Wijzigingen | 1 193 |
-| Doorhalingen | 500 |
-| Insolventieprocedures | 323 |
-| Inschrijvingen | 118 |
-| Verkopen en overdrachten | 65 |
-
 ## 2. Wat de BODACC API u biedt
 
 De BODACC (Bulletin Officiel des Annonces Civiles et Commerciales) is het officiële publicatieblad

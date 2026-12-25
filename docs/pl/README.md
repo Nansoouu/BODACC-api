@@ -24,16 +24,6 @@ Te liczby nie są skopiowane: są **dostarczane na żywo przez samo BODACC API**
 je sam, a potem sprawdź je ponownie jutro.
 
 
-| Rodzina BODACC | Ogłoszenia dzisiaj |
-|---|---|
-| Składanie sprawozdań finansowych | 2 306 |
-| Zakładanie spółek | 1 415 |
-| Zmiany | 1 193 |
-| Wykreślenia | 500 |
-| Postępowania upadłościowe | 323 |
-| Rejestracje | 118 |
-| Sprzedaże i cesje | 65 |
-
 ## 2. Co daje BODACC API
 
 BODACC (Bulletin Officiel des Annonces Civiles et Commerciales) to oficjalny dziennik urzędowy

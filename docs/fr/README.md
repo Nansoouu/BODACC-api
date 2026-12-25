@@ -26,16 +26,6 @@ Vérifiez-les vous-même, puis revérifiez demain.
 
 Le BODACC a publié aujourd'hui des annonces dans sept familles :
 
-| Famille BODACC | Annonces du jour |
-|---|---|
-| Dépôts des comptes | 2 306 |
-| Créations | 1 415 |
-| Modifications | 1 193 |
-| Radiations | 500 |
-| Procédures collectives | 323 |
-| Immatriculations | 118 |
-| Ventes et cessions | 65 |
-
 ## 2. Ce que l'API BODACC vous donne
 
 Le BODACC (Bulletin Officiel des Annonces Civiles et Commerciales) est le journal officiel de la vie

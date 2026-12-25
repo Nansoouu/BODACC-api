@@ -24,16 +24,6 @@ Những con số này không phải được sao chép lại: chúng **được 
 Bạn hãy tự kiểm tra, rồi kiểm tra lại vào ngày mai.
 
 
-| Nhóm BODACC | Thông báo hôm nay |
-|---|---|
-| Nộp báo cáo tài chính | 2 306 |
-| Thành lập doanh nghiệp | 1 415 |
-| Sửa đổi | 1 193 |
-| Xóa tên | 500 |
-| Thủ tục phá sản | 323 |
-| Đăng ký | 118 |
-| Bán và chuyển nhượng | 65 |
-
 ## 2. API BODACC mang lại cho bạn những gì
 
 BODACC (Bulletin Officiel des Annonces Civiles et Commerciales) là công báo chính thức về đời sống
