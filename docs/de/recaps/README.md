@@ -6,6 +6,7 @@ Die täglichen Rückblicke, veröffentlicht auf BODACC.io, mit direkten Links zu
 
 | Datum | Artikel |
 |---|---|
+| 25 décembre 2026 | [Récapitulatif du 25 décembre 2026](https://bodacc.io/de/news/recapitulatif-complet-bodacc-26-12-2026) |
 | 23 décembre 2026 | [Récapitulatif du 23 décembre 2026](https://bodacc.io/de/news/recapitulatif-complet-bodacc-24-12-2026) |
 | 22 décembre 2026 | [Récapitulatif du 22 décembre 2026](https://bodacc.io/de/news/recapitulatif-complet-bodacc-23-12-2026) |
 | 22 décembre 2026 | [Récapitulatif du 22 décembre 2026](https://bodacc.io/de/news/recapitulatif-complet-bodacc-22-12-2026) |

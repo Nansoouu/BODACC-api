@@ -6,6 +6,7 @@ BODACC.io에 게시된 일일 요약과 각 언어 버전으로의 직접 링크
 
 | 날짜 | 기사 |
 |---|---|
+| 25 décembre 2026 | [Récapitulatif du 25 décembre 2026](https://bodacc.io/ko/nyuseu/recapitulatif-complet-bodacc-26-12-2026) |
 | 23 décembre 2026 | [Récapitulatif du 23 décembre 2026](https://bodacc.io/ko/nyuseu/recapitulatif-complet-bodacc-24-12-2026) |
 | 22 décembre 2026 | [Récapitulatif du 22 décembre 2026](https://bodacc.io/ko/nyuseu/recapitulatif-complet-bodacc-23-12-2026) |
 | 22 décembre 2026 | [Récapitulatif du 22 décembre 2026](https://bodacc.io/ko/nyuseu/recapitulatif-complet-bodacc-22-12-2026) |
