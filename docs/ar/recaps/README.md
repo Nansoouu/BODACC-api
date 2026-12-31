@@ -6,6 +6,7 @@
 
 | التاريخ | المقال |
 |---|---|
+| 31 décembre 2026 | [Récapitulatif du 31 décembre 2026](https://bodacc.io/ar/akhbar/recapitulatif-complet-bodacc-31-12-2026) |
 | 30 décembre 2026 | [Récapitulatif du 30 décembre 2026](https://bodacc.io/ar/akhbar/recapitulatif-complet-bodacc-30-12-2026) |
 | 25 décembre 2026 | [Récapitulatif du 25 décembre 2026](https://bodacc.io/ar/akhbar/recapitulatif-complet-bodacc-26-12-2026) |
 | 23 décembre 2026 | [Récapitulatif du 23 décembre 2026](https://bodacc.io/ar/akhbar/recapitulatif-complet-bodacc-24-12-2026) |
