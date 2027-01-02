@@ -6,6 +6,7 @@ De dagelijkse overzichten gepubliceerd op BODACC.io, met een directe link naar e
 
 | Datum | Artikel |
 |---|---|
+| 2 janvier 2027 | [Récapitulatif du 2 janvier 2027](https://bodacc.io/nl/nieuws/recapitulatif-complet-bodacc-02-01-2027) |
 | 31 décembre 2026 | [Récapitulatif du 31 décembre 2026](https://bodacc.io/nl/nieuws/recapitulatif-complet-bodacc-31-12-2026) |
 | 30 décembre 2026 | [Récapitulatif du 30 décembre 2026](https://bodacc.io/nl/nieuws/recapitulatif-complet-bodacc-30-12-2026) |
 | 25 décembre 2026 | [Récapitulatif du 25 décembre 2026](https://bodacc.io/nl/nieuws/recapitulatif-complet-bodacc-26-12-2026) |
